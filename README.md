@@ -20,7 +20,7 @@ Planned courses: ICT, Accounting, Business Administration and Economics.
 |---|---|
 | Project overview (this file) | Available |
 | Demo video | [link coming] |
-| Sample national results (ICT, course level) | Coming soon |
+| Skill demand vs teaching data (national, 59 skills) | Available |
 | Conference presentation certificates | Coming soon |
 
 ## What is open and what is not
