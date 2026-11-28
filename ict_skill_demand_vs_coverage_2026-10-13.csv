@@ -1,0 +1,60 @@
+Skill,Skill family,% of job adverts asking,% of ICT programmes teaching
+Cybersecurity & Information Assurance,Networking and security,53.56,29.7
+Information Systems & Systems Analysis,Emerging and applied,26.7,1.0
+"IT Governance, Audit & Compliance",Emerging and applied,25.0,0.8
+Computer Networks & Communication,Networking and security,19.99,72.8
+Systems Administration & IT Support,Cloud and infrastructure,16.3,4.4
+Cloud Computing & Infrastructure,Cloud and infrastructure,14.73,10.1
+Software Engineering & Architecture,Software engineering core,12.38,38.0
+Operating Systems & Linux,Software engineering core,9.41,51.5
+DevOps & CI/CD,Cloud and infrastructure,9.24,0.0
+Agile & Project Management,Software engineering core,8.6,44.0
+Database Design & Relational Databases,Data and databases,6.89,72.0
+Data Analysis & Visualisation,Data and databases,6.45,38.7
+Web Development,Software engineering core,6.43,54.0
+Artificial Intelligence & Machine Learning,AI and analytics,6.23,40.9
+Python,Programming languages,4.6,13.2
+Data Engineering & Big Data,Data and databases,4.44,4.0
+"Numerical Methods, Modelling & Simulation",Computing foundations,4.29,0.1
+Generative AI & LLMs,AI and analytics,3.9,0.0
+API Design & Integration,Software engineering core,3.53,0.0
+Version Control (Git),Software engineering core,2.52,0.0
+Enterprise Applications (ERP and CRM),Emerging and applied,2.47,0.8
+JavaScript,Programming languages,2.45,0.0
+Software Testing & QA,Software engineering core,2.23,15.0
+UI/UX and Human-Computer Interaction,Software engineering core,2.21,6.2
+Scripting and Shell Automation,Cloud and infrastructure,2.08,0.0
+Office Productivity and Spreadsheets,Emerging and applied,1.94,8.6
+Java,Programming languages,1.92,8.5
+Robotics & Automation,Emerging and applied,1.68,8.5
+TypeScript,Programming languages,1.62,0.0
+Mobile App Development,Software engineering core,1.41,50.8
+Content Management and Collaboration Platforms,Emerging and applied,1.26,0.0
+C# and .NET,Programming languages,1.25,0.0
+Embedded Systems & IoT,Emerging and applied,1.14,10.8
+NoSQL Databases,Data and databases,1.08,0.0
+Distributed & Parallel Systems,Software engineering core,1.05,0.1
+Digital Forensics,Networking and security,1.0,11.9
+C and C++,Programming languages,0.82,8.5
+Go and Rust,Programming languages,0.77,0.0
+Data Structures & Algorithms,Software engineering core,0.65,44.5
+PHP,Programming languages,0.44,0.0
+Ruby,Programming languages,0.42,0.0
+E-Commerce & Digital Business,Emerging and applied,0.4,0.1
+Natural Language Processing,AI and analytics,0.39,0.3
+Geographic Information Systems,Data and databases,0.37,0.0
+Object-Oriented Programming,Software engineering core,0.37,53.5
+"Older languages (Fortran, COBOL, Pascal, BASIC)",Programming languages,0.36,0.1
+R and Statistical Computing,Data and databases,0.36,4.6
+Blockchain & Distributed Ledgers,Emerging and applied,0.34,38.4
+Computer Vision & Image Processing,AI and analytics,0.23,0.0
+Digital Design Tools,Emerging and applied,0.21,0.0
+Computer Architecture & Digital Logic,Computing foundations,0.14,47.0
+Computer Graphics & Multimedia,Software engineering core,0.13,8.6
+Theory of Computation,Computing foundations,0.12,38.4
+"Quantum, AR/VR & other emerging technology",Emerging and applied,0.1,0.0
+Scala,Programming languages,0.08,0.0
+"Logic and functional languages (Prolog, Lisp)",Programming languages,0.05,0.7
+Discrete Structures & Logic,Computing foundations,0.04,4.9
+Assembly language,Programming languages,0.02,19.6
+Compilers & Programming Language Theory,Computing foundations,0.02,0.1
